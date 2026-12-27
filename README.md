@@ -1,3 +1,5 @@
+适用范围：Canary 1222_04 起，必须具有插件清单列出的 API 3 扩展。
+
 # Tatsukini-Neon-Beat-Grid
 
 NEON//SCOPE 插件：**节拍网格 / Tap tempo / 自动 BPM**（apiVersion 3）

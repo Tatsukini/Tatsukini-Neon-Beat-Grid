@@ -1,15 +1,38 @@
 {
   "name": "Tatsukini-Neon-Beat-Grid",
   "id": "tatsukini-neon-beat-grid",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "apiVersion": 3,
   "entry": "index.js",
   "description": "NEON//SCOPE 插件：节拍网格 / Tap tempo / 自动 BPM。离线分析 BPM 与 beats，在舞台绘制节拍网格与拍点脉冲；自带节拍网格模块，支持 Tap tempo、手动 BPM、拍点偏移与每小节拍数。",
   "author": "Tatsukini",
   "license": "AGPL-3.0-or-later",
   "repository": "https://github.com/Tatsukini/Tatsukini-Neon-Beat-Grid",
-  "permissions": ["modules"],
-  "keywords": ["visualizer", "beat", "bpm", "tempo", "grid", "tap"],
-  "entrypoints": { "main": "index.js" },
-  "depends": { "neon-scope": ">=0.1.4" }
+  "permissions": [
+    "modules"
+  ],
+  "keywords": [
+    "visualizer",
+    "beat",
+    "bpm",
+    "tempo",
+    "grid",
+    "tap"
+  ],
+  "entrypoints": {
+    "main": "index.js"
+  },
+  "depends": {
+    "neon-scope": ">=0.1.4"
+  },
+  "compatibility": {
+    "channels": [
+      "canary"
+    ],
+    "minVersion": "0.1.4",
+    "minBuild": "1222_04",
+    "requires": [
+      "audio.analyze"
+    ]
+  }
 }
