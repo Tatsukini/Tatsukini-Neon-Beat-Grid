@@ -1,7 +1,7 @@
 {
   "name": "Tatsukini-Neon-Beat-Grid",
   "id": "tatsukini-neon-beat-grid",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "apiVersion": 3,
   "entry": "index.js",
   "description": "NEON//SCOPE 插件：节拍网格 / Tap tempo / 自动 BPM。离线分析 BPM 与 beats，在舞台绘制节拍网格与拍点脉冲；自带节拍网格模块，支持 Tap tempo、手动 BPM、拍点偏移与每小节拍数。",
@@ -27,7 +27,8 @@
   },
   "compatibility": {
     "channels": [
-      "canary"
+      "canary",
+      "stable"
     ],
     "minVersion": "0.1.4",
     "minBuild": "1222_04",
